@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, "Noto Sans Devanagari", sans-serif;
+    background: #f4f8f5;
+    color: #222;
+    line-height: 1.7;
+}
+
+.container {
+    width: 92%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   PLANT TITLE
+========================= */
+
+.plant-intro {
+    text-align: center;
+}
+
+.plant-info h1 {
+    color: #08783f;
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   PLANT IMAGE
+========================= */
+
+.plant-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto 30px;
+}
+
+.plant-image img {
+    width: 70%;
+    max-width: 550px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   PLANT DETAILS
+========================= */
+
+.details {
+    background: #f0f8f3;
+    border-radius: 18px;
+    padding: 25px 35px;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.details p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.details strong {
+    color: #08783f;
+}
+
+
+/* =========================
+   MANAGEMENT
+========================= */
+
+.management {
+    margin-top: 35px;
+}
+
+.management h2 {
+    text-align: center;
+    color: #08783f;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.management-box {
+    background: #f0f8f3;
+    border-radius: 18px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+}
+
+.management-box h3 {
+    color: #08783f;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.management-box ul {
+    padding-left: 25px;
+}
+
+.management-box li {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.sub-list {
+    margin-top: 5px;
+}
+
+
+/* =========================
+   IMPORTANT NOTE
+========================= */
+
+.important-note {
+    background: #e6f5eb;
+    border-left: 5px solid #08783f;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.important-note strong {
+    color: #08783f;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+        padding: 22px 18px;
+        border-radius: 18px;
+    }
+
+    .plant-info h1 {
+        font-size: 34px;
+    }
+
+    .plant-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .details {
+        padding: 20px;
+    }
+
+    .details p {
+        font-size: 16px;
+    }
+
+    .management h2 {
+        font-size: 27px;
+    }
+
+    .management-box {
+        padding: 20px;
+    }
+
+    .management-box h3 {
+        font-size: 18px;
+    }
+
+    .management-box li {
+        font-size: 15px;
+    }
+
+    .important-note {
+        font-size: 15px;
+    }
+}
